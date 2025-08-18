@@ -30,8 +30,16 @@ In the future, I would use tools like the OWASP Maven Dependency Check to assess
 
 ### **How did you make certain the code and software application were functional and secure? After refactoring the code, how did you check to see whether you introduced new vulnerabilities?**
 
-I made certain the code and application
+I made certain the code and application were functional by first ensuring that the console was not throwing any errors. Once I made sure of that, I began running the server and ensured that I was able to run the server without any errors. Once the server was up and running with no errors, I made sure that I was able to implement HTTPS. I noticed that I was running into issues, even after adding my certificate as a trusted certificate in Chrome and on my computer. I discovered that I could set a DNS in my certificate. So, I set the DNS of my certificate to point to localhost and added it to my project. Once my project was using HTTPS, I updated my dependencies and libraries to the most recent versions. To check that I didn't introduce new vulnerabilities, I ran the dependency check once again and found no issues.
+
+---
 
 ### **What resources, tools, or coding practices did you use that might be helpful in future assignments or tasks?**
 
+In this project, I used multiple different tools and coding practices that I feel would be helpful in future assignments. The first tool I used was the dependency check, which scanned my project for any known vulnerabilities. For future assignments in other classes and beyond, I can see myself running dependency checks to ensure that there are no vulnerabilities in my application. I also applied the practice of using modern, secure algorithms in my application by implementing SHA-256, one of the most known and secure algorithm ciphers available, to verify data integrity. This also aligns with the industry standards for cryptography to ensure that sensitive information is protected. These tools and practices will be valuable in maintaining secure and reliable software, both in class projects and in my career. 
+
+---
+
 ### **Employers sometimes ask for examples of work that you have successfully completed to show your skills, knowledge, and experience. What might you show future employers from this assignment?**
+
+From this assignment, I could show future employers several examples of my skills, knowledge, and experience. I can demonstrate my ability to maintain and secure software through the use of dependency checks and updating dependency versions. I could also highlight the implementation of HTTPS through the use of a self-signed certificate. I could also showcase the SHA-256 checksum I implemented into my project, demonstrating my ability to use modern cryptography to ensure that data is secure. In all, this demonstrates my knowledge of secure coding practices, assessing and mitigating vulnerabilities, and applying industry-standard tools and techniques into my workflow.
